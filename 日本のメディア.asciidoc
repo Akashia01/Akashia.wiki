@@ -1,2 +1,4 @@
 メディア各種
-[Yahooニュース](https://news.yahoo.co.jp/)
+
+https://news.yahoo.co.jp/[Yahooニュース]
+いろいろ
